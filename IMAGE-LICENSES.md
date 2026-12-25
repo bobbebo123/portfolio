@@ -18,14 +18,14 @@
 | salon | salon.webp، salon-detail.webp | أصلية | ملك المشروع | آمنة — استبدلت صورتين مصدرهما غير معروف |
 | realty | realty.webp | ويكيميديا كومنز — Curved modern apartment building with glass stairwell tower.jpg (Wiki.cullin) | CC0 | آمنة — موثّقة |
 | realty | realty-detail.webp | أصلية | ملك المشروع | آمنة — استبدلت صورة مصدرها غير معروف |
-| smilecare | room.jpg، og.jpg | ويكيميديا كومنز — Dental treatment room featuring equipment and a chair in a modern clinic.jpg (Shixart1985) | CC BY 2.0 | إسناد مطلوب — مكتوب في الفوتر + CREDITS.md |
+| smilecare | room.jpg، og.jpg | أصلية (اتولدت للنموذج) | ملك المشروع | آمنة — استبدلت صورة ويكيميديا CC BY 2.0 |
 | villa3d | living.jpg | Poly Haven — Lebombo (Greg Zaal) | CC0 | آمنة |
 | villa3d | master.jpg | Poly Haven — Relax Inn Seaview Suite (Dario Barresi، Jenelle van Heerden) | CC0 | آمنة |
 | villa3d | room2.jpg | Poly Haven — Hotel Room (Greg Zaal) | CC0 | آمنة |
 | villa3d | bath.jpg | Poly Haven — Modern Bathroom (Adrian Kubasa) | CC0 | آمنة |
 | villa3d | poster.webp | مقصوصة من living.jpg | CC0 (مشتقة) | آمنة |
-| darel-tagen | bamia، molokheya، kebab، feteer، mahshi، kunafa | ويكيميديا كومنز (تفاصيل في darel-tagen/CREDITS.md) | CC BY-SA 3.0/2.0/4.0 وCC BY 2.0 | إسناد مطلوب — مكتوب في الفوتر + CREDITS.md |
-| darel-tagen | baba.webp، koshary.webp | ويكيميديا كومنز (نفس الملف) | CC BY 2.0 / CC BY-SA 4.0 | موثّقة لكن مش مستخدمة في الصفحة |
+| darel-tagen | bamia، molokheya، kebab، feteer، mahshi، kunafa | أصلية (اتولدت للنموذج) | ملك المشروع | آمنة — استبدلت ٦ صور ويكيميديا CC BY-SA/CC BY |
+| darel-tagen | baba.webp، koshary.webp | (اتشالت من الباكدج) | — | حذف |
 | thumbs/ | 14 صورة مصغّرة | سكرين شوت من صفحاتنا | ملك المشروع | آمنة |
 
 ## ملاحظات للبائع
