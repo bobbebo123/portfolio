@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بولا مرقوس | تصميم مواقع للشركات الصغيرة في مصر</title>
+<meta name="description" content="مواقع عربية سريعة للعيادات والمطاعم والمحلات: صفحة واحدة بـ4,500 جنيه في 4 أيام، أو موقع شركة بـ9,500، أو متجر صغير بـ16,500. شوف 7 نماذج شغالة.">
+<meta name="theme-color" content="#0d1b1a">
+<meta property="og:title" content="بولا مرقوس | تصميم مواقع">
+<meta property="og:description" content="موقع يفتح في ثانية ويجيب طلبات. 7 نماذج شغالة، وأسعار مكتوبة.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d1b1a;--ink2:#122524;--paper:#f7f6f2;--white:#fff;--teal:#0f766e;--teal-l:#5eead4;--mut:#5b6663;--line:#e2e0d8;--r:14px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Cairo,system-ui,sans-serif;font-size:17px;line-height:1.8}
+img{max-width:100%;display:block}
+h1,h2,h3{margin:0;line-height:1.3;font-weight:900}
+h1{font-size:clamp(2rem,7vw,3.6rem);letter-spacing:-.5px}
+h2{font-size:clamp(1.5rem,4.6vw,2.3rem)}
+h3{font-size:1.12rem;font-weight:700}
+p{margin:0}
+a{color:inherit}
+.wrap{width:min(1140px,100% - 2.4rem);margin-inline:auto}
+.skip{position:absolute;inset-inline-start:-999px}
+.skip:focus{inset-inline-start:1rem;top:1rem;background:var(--teal);color:#fff;padding:.5rem 1rem;z-index:99}
+header{position:sticky;top:0;z-index:20;background:rgba(247,246,242,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{text-decoration:none;font-weight:900;font-size:1.2rem;display:flex;align-items:center;gap:.55rem}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--ink);color:var(--teal-l);display:grid;place-items:center;font-size:1rem;font-style:normal}
+nav{margin-inline-start:auto}
+nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;font-size:.93rem}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--ink)}
+.burger{display:none;margin-inline-start:auto;background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:.4rem .7rem;font:inherit}
+.cta{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:.75rem 1.4rem;border-radius:10px;border:0;font:inherit;font-size:1rem;cursor:pointer}
+.cta.wa{background:#128c7e}
+.cta.line{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.hero{padding:clamp(2rem,6vw,4.2rem) 0 clamp(1.6rem,4vw,2.6rem)}
+.hero .kicker{display:inline-block;font-size:.85rem;color:var(--teal);background:#e6f4f1;border:1px solid #c9e8e1;padding:.25rem .8rem;border-radius:999px;margin-bottom:1.1rem;font-weight:600}
+.hero p.lead{font-size:clamp(1.02rem,2.6vw,1.25rem);color:#3d4a47;margin-top:1.2rem;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+.hero-actions .note{font-size:.85rem;color:var(--mut);align-self:center}
+.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:2.2rem}
+.proof div{background:var(--white);padding:1rem;text-align:center}
+.proof b{display:block;font-size:1.3rem}
+.proof small{color:var(--mut);font-size:.8rem}
+section{padding:clamp(2.2rem,5.5vw,3.8rem) 0;border-top:1px solid var(--line)}
+section.dark{background:var(--ink);color:#fff;border-top:0}
+section.dark .sub{color:#a9b6b3}
+.sub{color:var(--mut);margin-top:.6rem;max-width:60ch}
+.grid3{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));margin-top:1.8rem}
+.pack{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.4rem;display:flex;flex-direction:column;gap:.7rem}
+.pack.best{border-color:var(--teal);box-shadow:0 0 0 2px #cdeae5 inset}
+.pack .tag{align-self:flex-start;font-size:.78rem;background:var(--teal);color:#fff;padding:.1rem .65rem;border-radius:999px;font-weight:700}
+.pack .price{font-size:1.9rem;font-weight:900;line-height:1.2}
+.pack .price small{font-size:.82rem;font-weight:400;color:var(--mut)}
+.pack ul{margin:0;padding-inline-start:1.1rem;display:grid;gap:.35rem;font-size:.94rem;color:#3d4a47}
+.pack .cta{margin-top:auto;justify-content:center;text-align:center}
+.pack .days{font-size:.85rem;color:var(--teal);font-weight:700}
+.extra{margin-top:1.2rem;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.2rem;font-size:.95rem}
+.extra b{color:var(--teal)}
+.works{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:1.8rem}
+.work{background:var(--white);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.work .shot{display:block;background:#e9e7e0;aspect-ratio:4/3;overflow:hidden}
+.work .shot img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.work .body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.work h3{font-size:1rem}
+.work p{font-size:.86rem;color:var(--mut)}
+.work .links{display:flex;gap:.8rem;margin-top:auto;padding-top:.6rem;font-size:.88rem;font-weight:700}
+.work .links a{text-decoration:none;color:var(--teal)}
+.work .links a.alt{color:var(--mut)}
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:1.6rem}
+.step{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.1rem}
+.step b{display:block;color:var(--teal);margin-bottom:.25rem}
+.step p{font-size:.93rem;color:var(--mut)}
+.why{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:1.6rem}
+.why div{background:var(--ink2);border:1px solid #24403d;border-radius:var(--r);padding:1.1rem}
+.why b{display:block;margin-bottom:.3rem}
+.why p{font-size:.92rem;color:#a9b6b3}
+.faq{display:grid;gap:.6rem;margin-top:1.6rem}
+details{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:.9rem 1.1rem}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--mut);font-size:.95rem;margin-top:.5rem}
+form{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.4rem;margin-top:1.8rem;display:grid;gap:.9rem}
+.field{display:grid;gap:.3rem}
+label{font-size:.9rem;color:var(--mut)}
+input,select,textarea{font:inherit;background:#fbfbf8;border:1px solid #dcdad1;color:var(--ink);border-radius:9px;padding:.7rem .8rem;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);outline-offset:1px}
+[aria-invalid=true]{border-color:#b03a3a;background:#fdf1f1}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.status{font-size:.88rem;color:#b03a3a;min-height:1.1rem}
+.done{background:#eff7f5;border:1px solid var(--teal);border-radius:10px;padding:1rem}
+footer.site{background:var(--ink);color:#a9b6b3;padding:2.2rem 0 2.6rem;font-size:.9rem}
+footer.site .cols{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+footer.site b{color:#fff;display:block;margin-bottom:.3rem}
+footer.site a{color:var(--teal-l);text-decoration:none}
+.credit{font-size:.76rem;color:#7b8a87;margin-top:1.6rem;line-height:1.7}
+@media(max-width:720px){
+  nav{position:absolute;inset-inline:0;top:100%;background:var(--paper);display:none;padding:1rem;border-bottom:1px solid var(--line)}
+  nav.is-open{display:block}
+  nav ul{flex-direction:column;gap:.8rem}
+  .burger{display:block}
+  .bar .cta{display:none}
+  .row2{grid-template-columns:1fr}
+  .proof{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">تخطى للفهرس</a>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top"><i>ب</i> بولا مرقوس</a>
+    <button class="burger" data-nav-toggle aria-expanded="false" aria-controls="nav">القائمة</button>
+    <nav id="nav" data-nav aria-label="روابط الصفحة">
+      <ul>
+        <li><a href="#packs">الباقات</a></li>
+        <li><a href="#works">الأعمال</a></li>
+        <li><a href="#why">ليه أنا</a></li>
+        <li><a href="#faq">أسئلة</a></li>
+      </ul>
+    </nav>
+    <a class="cta wa" href="https://wa.me/201200581162?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D9%84%D9%86%D8%B4%D8%A7%D8%B7%D9%8A">اطلب موقعك</a>
+  </div>
+</header>
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap">
+    <span class="kicker">مواقع عربية · موبايل أولًا · تسليم في ٤ أيام</span>
+    <h1>موقعك يفتح في ثانية،<br>ويجيب طلبات — مش بس يوصف شغلك.</h1>
+    <p class="lead">بصمّم مواقع للعيادات والمطاعم والمحلات والشركات الصغيرة: عربي صح، سريع على نت الموبايل، وكل حاجة فيه بتوصل لك على واتساب. تحت ٧ نماذج شغالة دلوقتي وأسعارها.</p>
+    <div class="hero-actions">
+      <a class="cta wa" href="https://wa.me/201200581162?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D9%84%D9%86%D8%B4%D8%A7%D8%B7%D9%8A">كلّمني على واتساب</a>
+      <a class="cta line" href="#works">شوف الـ٧ نماذج</a>
+      <span class="note">الرد في نفس اليوم</span>
+    </div>
+    <div class="proof">
+      <div><b>٤ أيام</b><small>تسليم الصفحة الواحدة</small></div>
+      <div><b>٧ نماذج</b><small>تقدر تفتحها وتجربها الآن</small></div>
+      <div><b>من 4,500 ج</b><small>والدومين والاستضافة باسمك</small></div>
+    </div>
+  </div>
+</div>
+
+<section id="packs">
+  <div class="wrap">
+    <h2>الباقات والأسعار</h2>
+    <p class="sub">٣ باقات بس، والأسعار مكتوبة من الأول. الدفع نص السعر مقدم والنص التاني قبل التسليم، ومفيش مبلغ بيظهر بعد ما نبدأ.</p>
+    <div class="grid3">
+      <div class="pack">
+        <h3>صفحة واحدة</h3>
+        <div class="price">4,500 <small>جنيه</small></div>
+        <div class="days">التسليم: ٤ أيام</div>
+        <ul>
+          <li>صفحة واحدة، الموبايل أول حاجة فيها</li>
+          <li>زر واتساب وفورم تواصل وخريطة</li>
+          <li>الدومين والاستضافة باسمك</li>
+          <li>جولتين تعديل</li>
+        </ul>
+        <a class="cta" href="https://wa.me/201200581162?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9%20%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%AF%D8%A9%20(4,500%20%D8%AC)">اطلب الباقة</a>
+      </div>
+      <div class="pack best">
+        <span class="tag">الأكثر طلبًا للمحلات والعيادات</span>
+        <h3>موقع شركة</h3>
+        <div class="price">9,500 <small>جنيه</small></div>
+        <div class="days">التسليم: ١٠ أيام</div>
+        <ul>
+          <li>من ٦ لـ٨ صفحات: الرئيسية والخدمات وعن الشركة والتواصل</li>
+          <li>عربي أو إنجليزي (الاتنين مع بعض بـ1,500 زيادة)</li>
+          <li>معرض أعمال وسيو أساسي على جوجل</li>
+          <li>٣ جولات تعديل</li>
+        </ul>
+        <a class="cta" href="https://wa.me/201200581162?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%20(9,500%20%D8%AC)">اطلب الباقة</a>
+      </div>
+      <div class="pack">
+        <h3>متجر صغير</h3>
+        <div class="price">16,500 <small>جنيه</small></div>
+        <div class="days">التسليم: ١٥ يوم</div>
+        <ul>
+          <li>ووكومرس أو شوبيفاي على حسابك</li>
+          <li>٢٠ منتج وأقسام وكوبونات</li>
+          <li>ربط الدفع والشحن وتجربة طلب كاملة</li>
+          <li>ساعة تدريب مسجّلة لإدارة المتجر</li>
+        </ul>
+        <a class="cta" href="https://wa.me/201200581162?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1%20%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%20(16,500%20%D8%AC)">اطلب الباقة</a>
+      </div>
+    </div>
+    <p class="extra"><b>إضافات محسوبة:</b> صفحة زيادة 900 جنيه · صيانة شهرية من 490 جنيه · نسخة إنجليزية 1,500 جنيه. أي حاجة بره الباقة بتتكتب في عرض السعر قبل البدء.</p>
+  </div>
+</section>
+
+<section id="works" class="dark">
+  <div class="wrap">
+    <h2>٧ نماذج شغالة</h2>
+    <p class="sub">كل واحد فيهم موقع كامل — افتحه من الموبايل وجرب الفورم بنفسك. دي نماذج عرض، والأسعار والأرقام اللي جواها توضيحية.</p>
+    <div class="works">
+      <article class="work">
+        <a class="shot" href="https://bobbebo123.github.io/smilecare-demo/" target="_blank" rel="noopener"><img src="thumbs/smilecare.webp" alt="نموذج موقع عيادة أسنان" loading="lazy" width="800" height="600"></a>
+        <div class="body"><h3>عيادة أسنان</h3><p>حجز مواعيد أونلاين، خدمات وأسعار، وخريطة.</p>
+          <div class="links"><a href="https://bobbebo123.github.io/smilecare-demo/" target="_blank" rel="noopener">شوف الموقع</a><a class="alt" href="https://wa.me/201200581162?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D9%86%D9%85%D9%88%D8%B0%D8%AC%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9">اطلب زي ده</a></div>
+        </div>
+      </article>
+      <article class="work">
+        <a class="shot" href="https://bobbebo123.github.io/darel-tagen-demo/" target="_blank" rel="noopener"><img src="thumbs/restaurant.webp" alt="نموذج موقع مطعم مصري" loading="lazy" width="800" height="600"></a>
+        <div class="body"><h3>مطعم</h3><p>منيو بأسعار، سلة طلب، وحجز طربيزة.</p>
+          <div class="links"><a href="https://bobbebo123.github.io/darel-tagen-demo/" target="_blank" rel="noopener">شوف الموقع</a><a class="alt" href="https://wa.me/201200581162?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D9%86%D9%85%D9%88%D8%B0%D8%AC%20%D8%A7%D9%84%D9%85%D8%B7%D8%B9%D9%85">اطلب زي ده</a></div>
+        </div>
+      </article>
+      <article class="work">
+        <a class="shot" href="https://bobbebo123.github.io/iron-doors-demo/" target="_blank" rel="noopener"><img src="thumbs/doors.webp" alt="نموذج موقع ورشة أبواب حديد" loading="lazy" width="800" height="600"></a>
+        <div class="body"><h3>ورشة أبواب حديد</h3><p>معرض أعمال وطلب عرض سعر بالمقاسات.</p>
+          <div class="links"><a href="https://bobbebo123.github.io/iron-doors-demo/" target="_blank" rel="noopener">شوف الموقع</a><a class="alt" href="https://wa.me/201200581162?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D9%86%D9%85%D9%88%D8%B0%D8%AC%20%D8%A7%D9%84%D8%A3%D8%A8%D9%88%D8%A7%D8%A8">اطلب زي ده</a></div>
+        </div>
+      </article>
+      <article class="work">
+        <a class="shot" href="gym/" target="_blank" rel="noopener"><img src="thumbs/gym.webp" alt="نموذج موقع جيم" loading="lazy" width="800" height="600"></a>
+        <div class="body"><h3>جيم ونادي لياقة</h3><p>باقات شهرية، مدربين، وحجز تجربة مجانية.</p>
+          <div class="links"><a href="gym/" target="_blank" rel="noopener">شوف الموقع</a><a class="alt" href="https://wa.me/201200581162?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D9%86%D9%85%D9%88%D8%B0%D8%AC%20%D8%A7%D9%84%D8%AC%D9%8A%D9%85">اطلب زي ده</a></div>
+        </div>
+      </article>
+      <article class="work">
+        <a class="shot" href="law/" target="_blank" rel="noopener"><img src="thumbs/law.webp" alt="نموذج موقع مكتب محاماة" loading="lazy" width="800" height="600"></a>
+        <div class="body"><h3>مكتب محاماة</h3><p>تخصصات، أتعاب معلنة، وحجز استشارة.</p>
+          <div class="links"><a href="law/" target="_blank" rel="noopener">شوف الموقع</a><a class="alt" href="https://wa.me/201200581162?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D9%86%D9%85%D9%88%D8%B0%D8%AC%20%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9">اطلب زي ده</a></div>
+        </div>
+      </article>
+      <article class="work">
+        <a class="shot" href="salon/" target="_blank" rel="noopener"><img src="thumbs/salon.webp" alt="نموذج موقع صالون تجميل" loading="lazy" width="800" height="600"></a>
+        <div class="body"><h3>صالون تجميل</h3><p>قائمة خدمات بأسعار، باقات، وحجز ميعاد.</p>
+          <div class="links"><a href="salon/" target="_blank" rel="noopener">شوف الموقع</a><a class="alt" href="https://wa.me/201200581162?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D9%86%D9%85%D9%88%D8%B0%D8%AC%20%D8%A7%D9%84%D8%B5%D8%A7%D9%84%D9%88%D9%86">اطلب زي ده</a></div>
+        </div>
+      </article>
+      <article class="work">
+        <a class="shot" href="realty/" target="_blank" rel="noopener"><img src="thumbs/realty.webp" alt="نموذج موقع شركة عقارات" loading="lazy" width="800" height="600"></a>
+        <div class="body"><h3>شركة عقارات</h3><p>وحدات بمساحات وأسعار، وطلب معاينة.</p>
+          <div class="links"><a href="realty/" target="_blank" rel="noopener">شوف الموقع</a><a class="alt" href="https://wa.me/201200581162?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D9%86%D9%85%D9%88%D8%B0%D8%AC%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA">اطلب زي ده</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="clone">
+  <div class="wrap">
+    <h2>اطلب موقع زي ده</h2>
+    <p class="sub">اخترت نموذج عجبك؟ بنفس الفكرة وبمحتوى نشاطك: بنغيّر الألوان والصور والكلام والأسعار، ونحط رقمك وعنوانك، ونسلّمك لينك تجريبي في ٤ أيام — والتعديلات بتتم في نفس اليوم.</p>
+    <div class="steps">
+      <div class="step"><b>١. تبعت النموذج</b><p>ابعت لينك النموذج اللي عجبك + اسم نشاطك ورقمك على واتساب.</p></div>
+      <div class="step"><b>٢. عرض سعر مكتوب</b><p>بعد نص ساعة كلام، بيوصلك عرض فيه السعر والمدة وكل اللي داخل، ومفيش مفاجآت بعده.</p></div>
+      <div class="step"><b>٣. نص السعر مقدم</b><p>نبدأ بعد الدفعة الأولى، وتشوف نسخة تجريبية على لينك قبل ما أي حاجة تتنشر.</p></div>
+      <div class="step"><b>٤. التسليم</b><p>الموقع بيروح على دومينك واستضافتك، وبتاخد ملفات الموقع وشرح إدارة بسيط.</p></div>
+    </div>
+    <p style="margin-top:1.4rem"><a class="cta wa" href="https://wa.me/201200581162?text=%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D9%86%D9%85%D8%A7%D8%B0%D8%AC%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D9%86%D9%85%D9%88%D8%B0%D8%AC%20...">ابعت النموذج على واتساب</a></p>
+  </div>
+</section>
+
+<section id="why" class="dark">
+  <div class="wrap">
+    <h2>ليه أنا</h2>
+    <div class="why">
+      <div><b>سعر ومدة مكتوبين</b><p>عرض سعر واحد قبل البدء: السعر والمدة واللي داخل. مفيش صفحة زيادة بتظهر في الآخر.</p></div>
+      <div><b>سريع فعلًا</b><p>صفحة واحدة خفيفة، من غير مكتبات تقيلة. بتفتح على نت الموبايل في ثانية أو اتنين.</p></div>
+      <div><b>عربي مظبوط</b><p>النص مكتوب بالعامية اللي عميلك بيفهمها، والاتجاه RTL من أول سطر — مش ترجمة من قالب إنجليزي.</p></div>
+      <div><b>الموقع باسمك</b><p>الدومين والاستضافة باسمك أنت، وبتاخد ملفات الموقع. مفيش حاجة مربوطة بيا.</p></div>
+      <div><b>التعديلات بحدود واضحة</b><p>جولتين أو تلاتة حسب الباقة، وكل تعديل بيخلص في نفس اليوم.</p></div>
+      <div><b>بعد التسليم</b><p>شرح مكتوب لإدارة الموقع، وصيانة شهرية اختيارية لو مش عايز تلمس حاجة.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>أسئلة بتتكرر</h2>
+    <div class="faq">
+      <details><summary>الموقع بياخد وقت قد إيه؟</summary><p>صفحة واحدة ٤ أيام، موقع شركة ١٠ أيام، متجر ١٥ يوم. المدة بتبدأ من يوم ما تبعت المحتوى والصور.</p></details>
+      <details><summary>الدومين والاستضافة على مين؟</summary><p>باسمك أنت. تكلفتهم في السنة بتتدفع لشركة الاستضافة مباشرة، ومش داخلة في سعر التصميم.</p></details>
+      <details><summary>هحتاج أجهز إيه؟</summary><p>اسم النشاط، الشعار لو موجود، الصور، وخدماتك وأسعارك. لو مفيش صور، بنساعدك تختار صور مرخصة.</p></details>
+      <details><summary>الموقع هيطلع في جوجل؟</summary><p>السيو الأساسي (العنوان والوصف وسرعة التحميل والموبايل) داخل الباقة. الترتيب على كلمات البحث شغل مستمر ومحتاج وقت، وبيقدر يتعمل بعد كده لو حبيت.</p></details>
+      <details><summary>أقدر أعدّل الموقع بنفسي؟</summary><p>آه. الموقع ملفات بسيطة، وفي شرح مكتوب لإدارة النصوص والصور. ولو مش عايز تلمس حاجة، فيه صيانة شهرية من 490 جنيه.</p></details>
+      <details><summary>الدفع إزاي؟</summary><p>نص السعر مقدم والنص التاني قبل التسليم. تحويل بنكي أو محفظة إلكترونية.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="order">
+  <div class="wrap">
+    <h2>ابعت طلبك</h2>
+    <p class="sub">اكتب اسم نشاطك ورقمك ونوع الموقع، وهرد عليك في نفس اليوم.</p>
+    <form data-wa="201200581162" data-intro="طلب موقع جديد">
+      <div data-step="1" style="display:grid;gap:.9rem">
+        <div class="row2">
+          <div class="field"><label for="o-name">الاسم</label><input id="o-name" name="name" data-label="الاسم" required autocomplete="name"></div>
+          <div class="field"><label for="o-tel">الموبايل</label><input id="o-tel" name="tel" type="tel" inputmode="tel" data-label="الموبايل" required autocomplete="tel" placeholder="01xxxxxxxxx"></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="o-biz">اسم النشاط</label><input id="o-biz" name="biz" data-label="النشاط"></div>
+          <div class="field"><label for="o-pack">الباقة</label>
+            <select id="o-pack" name="pack" data-label="الباقة">
+              <option>صفحة واحدة — 4,500 ج</option>
+              <option selected>موقع شركة — 9,500 ج</option>
+              <option>متجر صغير — 16,500 ج</option>
+              <option>لسه مش متأكد</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="o-note">تفاصيل</label><textarea id="o-note" name="note" data-label="التفاصيل" rows="3" placeholder="مثال: عيادة أسنان في قنا، عايز حجز مواعيد"></textarea></div>
+        <p class="status" data-status role="status" aria-live="polite"></p>
+        <button class="cta wa" type="submit">ابعت الطلب على واتساب</button>
+      </div>
+      <div class="done" data-done hidden>
+        <b>تم تسجيل طلبك.</b>
+        <p style="margin-top:.4rem">افتح واتساب وابعت الرسالة الجاهزة، وهرد عليك في نفس اليوم.</p>
+        <p style="margin-top:.5rem;color:#5b6663;font-size:.9rem" data-summary></p>
+        <p style="margin-top:.6rem"><a class="cta wa" data-link href="#" target="_blank" rel="noopener">افتح واتساب</a></p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div><b>بولا مرقوس</b><p>تصميم مواقع عربية للشركات الصغيرة في مصر.</p></div>
+      <div><b>تواصل</b><p><a href="https://wa.me/201200581162">واتساب: 0120 058 1162</a></p></div>
+      <div><b>ملاحظة</b><p>النماذج المعروضة صفحات عرض (ديمو)، والأرقام والأسعار اللي جواها توضيحية.</p></div>
+    </div>
+    <p class="credit">© <span data-year></span> بولا مرقوس. الصور المستخدمة في النماذج من ويكيميديا كومنز برخص CC0 وCC BY، والكريدت مكتوب في فوتر كل نموذج.</p>
+  </div>
+</footer>
+<script src="shared/app.js" defer></script>
+</body>
+</html>
