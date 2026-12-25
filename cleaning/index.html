@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لمعة | خدمات تنظيف للشقق والمكاتب</title>
+<meta name="description" content="لمعة: تنظيف عميق للشقق والفلل والمكاتب في القاهرة والجيزة. فريق ٣ أفراد، مواد مرخصة، وتقرير مصوّر بعد كل زيارة. أسعار مكتوبة.">
+<meta name="theme-color" content="#0891b2">
+<meta property="og:title" content="لمعة | خدمات تنظيف">
+<meta property="og:description" content="تنظيف عميق، وفريق ٣ أفراد، وتقرير مصوّر بعد الزيارة.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--aqua:#0891b2;--aqua-d:#0e7490;--sun:#f5b301;--paper:#f4fbfd;--white:#fff;--ink:#12323c;--mut:#5b7a85;--line:#d8ecf1;--r:16px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Cairo,system-ui,sans-serif;font-size:17px;line-height:1.8}
+img{max-width:100%;display:block}
+h1,h2,h3{margin:0;line-height:1.3;font-weight:800}
+h1{font-size:clamp(1.9rem,6.5vw,3.2rem)}
+h2{font-size:clamp(1.4rem,4.6vw,2.1rem)}
+h3{font-size:1.08rem}
+p{margin:0}
+a{color:inherit}
+.wrap{width:min(1100px,100% - 2.4rem);margin-inline:auto}
+.skip{position:absolute;inset-inline-start:-999px}
+.skip:focus{inset-inline-start:1rem;top:1rem;background:var(--aqua);color:#fff;padding:.5rem 1rem;z-index:99}
+header{position:sticky;top:0;z-index:20;background:rgba(244,251,253,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{text-decoration:none;font-weight:800;font-size:1.35rem;display:flex;align-items:center;gap:.5rem;color:var(--aqua-d)}
+.logo i{width:30px;height:30px;border-radius:50% 50% 50% 4px;background:var(--aqua);display:inline-block;transform:rotate(-20deg)}
+nav{margin-inline-start:auto}
+nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;font-size:.93rem}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--aqua-d)}
+.burger{display:none;margin-inline-start:auto;background:none;border:1px solid var(--line);color:var(--ink);border-radius:9px;padding:.4rem .7rem;font:inherit}
+.cta{display:inline-block;background:var(--aqua);color:#fff;text-decoration:none;font-weight:700;padding:.72rem 1.4rem;border-radius:999px;border:0;font:inherit;font-size:1rem;cursor:pointer}
+.cta.soft{background:#fff;color:var(--aqua-d);border:1.5px solid var(--aqua)}
+.hero{padding:clamp(1.8rem,5.5vw,3.4rem) 0 clamp(1.6rem,4vw,2.6rem)}
+.hero-grid{display:grid;gap:1.8rem;align-items:center}
+.hero .kicker{display:inline-block;background:#e2f6fa;color:var(--aqua-d);font-size:.84rem;font-weight:600;padding:.25rem .85rem;border-radius:999px;margin-bottom:1rem}
+.hero p{color:var(--mut);margin-top:1rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.badges{display:grid;gap:.6rem;margin-top:1.8rem;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.badge{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;font-size:.86rem;color:var(--aqua-d);font-weight:600}
+section{padding:clamp(2rem,5.5vw,3.4rem) 0;border-top:1px solid var(--line)}
+section.alt{background:var(--white)}
+.sub{color:var(--mut);margin-top:.5rem;max-width:56ch}
+.packs{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:1.6rem}
+.pack{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.25rem;display:flex;flex-direction:column;gap:.5rem}
+.pack.best{border-color:var(--aqua);box-shadow:0 0 0 2px rgba(8,145,178,.18) inset}
+.pack .price{font-size:1.6rem;font-weight:800;color:var(--aqua-d)}
+.pack .price small{font-size:.78rem;color:var(--mut);font-weight:400}
+.pack ul{margin:0;padding-inline-start:1.05rem;font-size:.92rem;color:#3c5c66;display:grid;gap:.3rem}
+.pack .cta{margin-top:auto;text-align:center;justify-content:center}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:1.6rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.15rem}
+.card p{color:var(--mut);font-size:.93rem;margin-top:.3rem}
+.card svg{width:26px;height:26px;stroke:var(--aqua);fill:none;stroke-width:1.7;margin-bottom:.6rem}
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin-top:1.5rem}
+.step{background:#e9f7fb;border-radius:12px;padding:1rem}
+.step b{display:block;color:var(--aqua-d);margin-bottom:.2rem}
+.step p{font-size:.92rem;color:#46666f}
+.quotes{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:1.5rem}
+blockquote{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1rem}
+blockquote footer{margin-top:.5rem;font-size:.84rem;color:var(--mut)}
+form{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.3rem;margin-top:1.6rem;display:grid;gap:.9rem}
+.field{display:grid;gap:.3rem}
+label{font-size:.9rem;color:var(--mut)}
+input,select,textarea{font:inherit;background:#fbfeff;border:1px solid #cde6ec;color:var(--ink);border-radius:10px;padding:.65rem .8rem;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--aqua);outline-offset:1px}
+[aria-invalid=true]{border-color:#b03a3a;background:#fdf1f1}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.status{font-size:.88rem;color:#b03a3a;min-height:1.1rem}
+.done{background:#e9f7fb;border:1px solid var(--aqua);border-radius:12px;padding:1rem}
+footer.site{background:#0b4a5a;color:#bcd9e0;padding:2rem 0 2.6rem;font-size:.9rem}
+footer.site .cols{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+footer.site b{display:block;color:#fff;margin-bottom:.3rem}
+footer.site a{color:#8fdcf0;text-decoration:none}
+.credit{font-size:.75rem;color:#84a9b4;margin-top:1.5rem;line-height:1.7}
+@media(max-width:720px){
+  nav{position:absolute;inset-inline:0;top:100%;background:var(--paper);display:none;padding:1rem;border-bottom:1px solid var(--line)}
+  nav.is-open{display:block}
+  nav ul{flex-direction:column;gap:.8rem}
+  .burger{display:block}
+  .bar .cta{display:none}
+  .row2{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">تخطى للفهرس</a>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top"><i></i> لمعة</a>
+    <button class="burger" data-nav-toggle aria-expanded="false" aria-controls="nav">القائمة</button>
+    <nav id="nav" data-nav aria-label="روابط الصفحة">
+      <ul>
+        <li><a href="#packs">الأسعار</a></li>
+        <li><a href="#services">إيه بنعمل</a></li>
+        <li><a href="#book">احجز</a></li>
+      </ul>
+    </nav>
+    <a class="cta" href="#book">احجز موعد</a>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">القاهرة والجيزة · معاد تحدده أنت، وفريق ٣ أفراد</span>
+      <h1>ترجع البيت نضيف،<br>من غير ما تشيل همّه.</h1>
+      <p>تنظيف عميق للشقق والفلل والمكاتب. بنيجي بمعدّاتنا ومواد مرخصة، وبنصوّر كل غرفة قبل وبعد، ولو فيه ملاحظة بنرجع تاني في ٢٤ ساعة.</p>
+      <div class="hero-actions">
+        <a class="cta" href="#book">احجز موعد</a>
+        <a class="cta soft" href="#packs">شوف الأسعار</a>
+      </div>
+      <div class="badges">
+        <span class="badge">٣ أفراد في كل زيارة</span>
+        <span class="badge">مواد مرخصة</span>
+        <span class="badge">تقرير مصوّر</span>
+        <span class="badge">إعادة مجانية لو محتاجة</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="packs">
+  <div class="wrap">
+    <h2>الأسعار</h2>
+    <p class="sub">الأسعار للزيارة الواحدة، والمواد داخلة في السعر. الاشتراك الشهري فيه خصم ١٠٪.</p>
+    <div class="packs">
+      <div class="pack">
+        <h3>شقة غرفتين</h3>
+        <div class="price">900 <small>جنيه / زيارة</small></div>
+        <ul><li>٢–٣ ساعات عمل</li><li>مطبخ وحمام</li><li>أرضيات وتلميع</li></ul>
+        <a class="cta" href="#book">احجز</a>
+      </div>
+      <div class="pack best">
+        <h3>شقة ٣ غرف</h3>
+        <div class="price">1,200 <small>جنيه / زيارة</small></div>
+        <ul><li>٣–٤ ساعات عمل</li><li>مطبخ وحمامين</li><li>شبابيك ونجف</li></ul>
+        <a class="cta" href="#book">احجز</a>
+      </div>
+      <div class="pack">
+        <h3>فيلا</h3>
+        <div class="price">2,500 <small>جنيه / زيارة</small></div>
+        <ul><li>فريق ٤ أفراد</li><li>دورين + سلالم</li><li>تراس وحديقة صغيرة</li></ul>
+        <a class="cta" href="#book">احجز</a>
+      </div>
+      <div class="pack">
+        <h3>مكتب أو عيادة</h3>
+        <div class="price">15 <small>جنيه / م²</small></div>
+        <ul><li>بعد مواعيد العمل</li><li>حد أدنى ٦٠٠ جنيه</li><li>فاتورة رسمية</li></ul>
+        <a class="cta" href="#book">احجز</a>
+      </div>
+      <div class="pack">
+        <h3>سجاد وموكيت</h3>
+        <div class="price">60 <small>جنيه / م²</small></div>
+        <ul><li>غسيل وتجفيف</li><li>إزالة بقع</li><li>بنشيل وبنرجّع</li></ul>
+        <a class="cta" href="#book">احجز</a>
+      </div>
+      <div class="pack">
+        <h3>بعد التشطيب</h3>
+        <div class="price">من 3,200 <small>جنيه</small></div>
+        <ul><li>إزالة مخلفات البناء</li><li>غسيل أرضيات ودهانات</li><li>يوم كامل</li></ul>
+        <a class="cta" href="#book">احجز</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="services">
+  <div class="wrap">
+    <h2>إيه بنعمل بالظبط</h2>
+    <div class="grid">
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M4 20l6-6M14 4l6 6-8 8H6v-6z"/></svg><h3>تنظيف عميق</h3><p>أرضيات وسيراميك وتلميع، وكل حاجة بنشيلها ونرجّعها مكانها.</p></div>
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/><circle cx="12" cy="12" r="8"/></svg><h3>مطبخ وحمام</h3><p>إزالة الدهون والبقع الجيرية، وتعقيم الأسطح وأماكن الطعام.</p></div>
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><path d="M7 6v12M17 6v12"/></svg><h3>شبابيك وزجاج</h3><p>الزجاج من الجهتين، وبنشيل الستاير لو محتاجة غسيل.</p></div>
+      <div class="card"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg><h3>تعقيم</h3><p>رش أسطح ومقابض، ومواد آمنة على الأطفال والحيوانات.</p></div>
+    </div>
+    <div class="steps">
+      <div class="step"><b>١. تحجز</b><p>بتختار النوع والتاريخ، وبنأكد الميعاد على واتساب.</p></div>
+      <div class="step"><b>٢. بنيجي</b><p>الفريق بيوصل في الميعاد بالمواد والمعدات.</p></div>
+      <div class="step"><b>٣. بنشتغل</b><p>٣–٤ ساعات حسب المساحة، ومفيش حاجة بنسيبها مفتوحة.</p></div>
+      <div class="step"><b>٤. بنسلّم</b><p>صور قبل وبعد، ومراجعة معاك قبل ما نمشي.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>كلام العملاء</h2>
+    <div class="quotes">
+      <blockquote><p>«جهزوا الشقة قبل ما أسلمها للمالك، والصور قبل وبعد خلّتني مش محتاج أروح أشوف.»</p><footer>م. سارة — المعادي</footer></blockquote>
+      <blockquote><p>«فريق منتظم ومحترم، وكل حاجة رجعت مكانها زي ما كانت.»</p><footer>أ. كريم — مدينة نصر</footer></blockquote>
+      <blockquote><p>«كان فيه بقعة على السجاد قالوا إنها مش هتطلع، ورجعوا تاني ببلاش وجربوا طريقة تانية.»</p><footer>ه. نهى — الشيخ زايد</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="book">
+  <div class="wrap">
+    <h2>احجز موعد</h2>
+    <p class="sub">اختار نوع المكان والتاريخ، وهنأكدلك الميعاد والسعر النهائي على واتساب.</p>
+    <form data-wa="201000000000" data-intro="طلب تنظيف — لمعة">
+      <div data-step="1" style="display:grid;gap:.9rem">
+        <div class="row2">
+          <div class="field"><label for="c-name">الاسم</label><input id="c-name" name="name" data-label="الاسم" required autocomplete="name"></div>
+          <div class="field"><label for="c-tel">الموبايل</label><input id="c-tel" name="tel" type="tel" inputmode="tel" data-label="الموبايل" required autocomplete="tel" placeholder="01xxxxxxxxx"></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="c-kind">نوع المكان</label>
+            <select id="c-kind" name="kind" data-label="نوع المكان">
+              <option>شقة غرفتين — 900 ج</option>
+              <option>شقة ٣ غرف — 1,200 ج</option>
+              <option>فيلا — 2,500 ج</option>
+              <option>مكتب أو عيادة</option>
+              <option>سجاد وموكيت</option>
+              <option>بعد التشطيب</option>
+            </select>
+          </div>
+          <div class="field"><label for="c-date">التاريخ</label><input id="c-date" name="date" type="date" data-label="التاريخ" required></div>
+        </div>
+        <div class="field"><label for="c-area">المنطقة</label>
+          <select id="c-area" name="area" data-label="المنطقة">
+            <option>المعادي</option><option>مدينة نصر</option><option>مصر الجديدة</option><option>الشيخ زايد</option><option>التجمع الخامس</option><option>منطقة تانية</option>
+          </select>
+        </div>
+        <p class="status" data-status role="status" aria-live="polite"></p>
+        <button class="cta" type="submit">ابعت الطلب على واتساب</button>
+      </div>
+      <div class="done" data-done hidden>
+        <b>تم تسجيل طلبك.</b>
+        <p style="margin-top:.4rem">افتح واتساب وابعت الرسالة، وهنأكدلك الميعاد والسعر.</p>
+        <p style="margin-top:.5rem;color:#5b7a85;font-size:.9rem" data-summary></p>
+        <p style="margin-top:.6rem"><a class="cta" data-link href="#" target="_blank" rel="noopener">افتح واتساب</a></p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div><b>لمعة</b><p>المعادي، القاهرة · بنشتغل في القاهرة والجيزة</p><p>يوميًا من ٨ ص لـ٨ م</p></div>
+      <div><b>تواصل</b><p><a href="tel:+201000000000">0100 0000 0000</a></p><p><a href="https://wa.me/201000000000">واتساب</a></p></div>
+      <div><b>ملاحظة</b><p>صفحة عرض (ديمو). الأسعار والمواعيد للعرض فقط.</p></div>
+    </div>
+    <p class="credit">© <span data-year></span> لمعة. صفحة عرض بغرض الديمو، من غير أي صورة خارجية.</p>
+  </div>
+</footer>
+<script src="../shared/app.js" defer></script>
+</body>
+</html>
