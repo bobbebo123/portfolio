@@ -1,10 +1,8 @@
-<!doctype html>
-<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>الياسمين — شقة 140 متر بجولة 3D | دار المعمار</title>
-<meta name="description" content="شقة 140 متر في كمبوند الياسمين، التجمع الخامس: 3 غرف و2 حمام وصالة 45 متر. اتفرج على الشقة بجولة 3D من موبايلك قبل ما تزورها. السعر والتقسيط مكتوبين.">
+<meta name="description" content="شقة 140 متر في كمبوند الياسمين، التجمع الخامس: 3 غرف و2 حمام وصالة 45 متر. جولة 360 درجة بصور حقيقية للصالة والغرف والحمام، من موبايلك قبل ما تزورها. السعر والتقسيط مكتوبين.">
 <meta name="theme-color" content="#0f231f">
 <meta property="og:title" content="الياسمين — جولة 3D في شقة 140 متر">
 <meta property="og:description" content="اتفرج على الشقة 3D من موبايلك: صالة 45 متر، 3 غرف، مطبخ أمريكي. السعر والتقسيط مكتوبين.">
@@ -13,6 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
 <link rel="preload" href="three.module.min.js" as="script" crossorigin>
+<link rel="preload" href="living.jpg" as="image">
 <style>
 :root{--ink:#0f231f;--ink2:#16322c;--sand:#f4f0e8;--white:#fff;--gold:#c8a24a;--gold-l:#e8d59b;--green:#1a5c4d;--mut:#5d6b66;--line:#e0dcd1;--r:16px}
 *{box-sizing:border-box}
@@ -94,6 +93,26 @@ footer a{color:var(--gold-l);text-decoration:none}
 .sticky .cta{flex:1;padding:.8rem 1rem;font-size:.97rem}
 @media(min-width:820px){.sticky{display:none}footer{padding-bottom:2rem}}
 .noscript3d{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:.9rem;padding:1rem;text-align:center}
+
+#stage{touch-action:pan-y;user-select:none;-webkit-user-select:none}
+#stage canvas{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+#stage.dragging canvas{cursor:grabbing}
+#stage .spots{position:absolute;inset:0;pointer-events:none;z-index:3}
+.spot{position:absolute;left:0;top:0;pointer-events:auto;display:inline-flex;align-items:center;gap:.4rem;background:rgba(9,20,17,.72);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.32rem .7rem;font:inherit;font-size:.78rem;font-weight:700;line-height:1;cursor:pointer;transform:translate(-50%,-50%);backdrop-filter:blur(4px);opacity:0;transition:opacity .25s,background .2s;white-space:nowrap}
+.spot:hover,.spot:focus-visible{background:rgba(26,92,77,.94);outline:none}
+.spot i{width:7px;height:7px;border-radius:50%;background:var(--gold-l);flex:0 0 auto;box-shadow:0 0 0 0 rgba(232,213,155,.75);animation:spotpulse 2.4s ease-out infinite}
+@keyframes spotpulse{0%{box-shadow:0 0 0 0 rgba(232,213,155,.7)}70%{box-shadow:0 0 0 11px rgba(232,213,155,0)}100%{box-shadow:0 0 0 0 rgba(232,213,155,0)}}
+.zoombar{position:absolute;inset-inline-end:.6rem;bottom:.6rem;z-index:4;display:flex;flex-direction:column;gap:.35rem}
+.zoombar button{width:34px;height:34px;border-radius:10px;border:1px solid rgba(255,255,255,.28);background:rgba(9,20,17,.66);color:#fff;font:inherit;font-size:1rem;line-height:1;cursor:pointer;backdrop-filter:blur(4px);display:grid;place-items:center}
+.zoombar button:hover{background:rgba(26,92,77,.92)}
+.loader{position:absolute;inset:0;z-index:5;display:none;place-items:center;gap:.6rem;background:rgba(11,21,18,.62);color:#fff;font-size:.85rem;backdrop-filter:blur(2px)}
+.loader.on{display:grid}
+.loader span{width:26px;height:26px;border-radius:50%;border:2.5px solid rgba(255,255,255,.28);border-top-color:var(--gold-l);animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.roomnote{margin-top:.55rem;font-size:.82rem;color:var(--mut)}
+#stage .badge3d{z-index:4}
+#stage .hint{z-index:4}
+
 </style>
 </head>
 <body>
@@ -113,26 +132,29 @@ footer a{color:var(--gold-l);text-decoration:none}
 <div class="wrap hero">
   <span class="kicker">◆ وحدات جاهزة للاستلام — ٨ وحدات بس</span>
   <h1>شقة ١٤٠ متر في الياسمين.<br>اتفرج عليها ٣D قبل ما تطلع سلم.</h1>
-  <p class="lead">صالة ٤٥ متر، ٣ غرف، ٢ حمام، مطبخ أمريكي وبلكونة ١٢ متر. اسحب بإيدك في المشهد تحت ولف حوالين الصالة، وبعدها احجز معاينة حقيقية في المشروع.</p>
+  <p class="lead">صالة ٤٥ متر، ٣ غرف، ٢ حمام، مطبخ أمريكي وبلكونة ١٢ متر. الجولة تحت صور ٣٦٠ درجة حقيقية: اسحب بإيدك تلف جوه الصالة، وانتقل بين الغرف من الأزرار اللي تحت المشهد.</p>
   <div class="price-line"><b>٣,٢٠٠,٠٠٠ جنيه</b><span>كاش · أو مقدم ٢٠٪ وأقساط لحد ٦٠ شهر</span></div>
   <div class="hero-actions">
     <a class="cta gold" href="https://wa.me/201200581162?text=عايز%20أحجز%20معاينة%20لشقة%20الياسمين%20140%20متر">احجز معاينة على واتساب</a>
     <a class="cta line" href="#plan">شوف المساحة والتفاصيل</a>
   </div>
 
-  <div id="stage" aria-label="جولة ثلاثية الأبعاد في صالة الشقة">
-    <span class="badge3d">جولة 3D</span>
-    <img class="poster" src="poster.webp" alt="صالة الشقة بجولة ثلاثية الأبعاد" width="960" height="640" hidden>
-    <div class="hint" id="hint"><i>↔</i> اسحب بإيدك تلف حوالين الصالة</div>
-    <noscript><div class="noscript3d">الجولة التفاعلية محتاجة JavaScript — تحت صور ومساحة الشقة كاملة.</div></noscript>
+  <div id="stage" aria-label="جولة ٣٦٠ درجة داخل الشقة">
+    <span class="badge3d">جولة ٣٦٠°</span>
+    <img class="poster" src="poster.webp" alt="صالة شقة الياسمين — جولة ٣٦٠ درجة" width="1600" height="1130" hidden>
+    <div class="spots" id="spots"></div>
+    <div class="zoombar"><button type="button" data-z="in" aria-label="تقريب">＋</button><button type="button" data-z="out" aria-label="تبعيد">−</button></div>
+    <div class="hint" id="hint"><i>↔</i> اسحب بإيدك تلف ٣٦٠ درجة</div>
+    <div class="loader" id="loader"><span></span>جاري تحميل المشهد…</div>
+    <noscript><div class="noscript3d">الجولة التفاعلية محتاجة JavaScript — تحت تفاصيل الشقة كاملة.</div></noscript>
   </div>
-  <div class="views" id="views" role="tablist" aria-label="زوايا المشهد">
-    <button class="on" data-view="0">الصالة</button>
-    <button data-view="1">السفرة</button>
-    <button data-view="2">المطبخ</button>
-    <button data-view="3">البلكونة</button>
-    <button data-view="4">من الباب</button>
+  <div class="views" id="views" role="tablist" aria-label="غرف الشقة">
+    <button class="on" data-room="0">الصالة</button>
+    <button data-room="1">الماستر</button>
+    <button data-room="2">غرفة ٢</button>
+    <button data-room="3">الحمام</button>
   </div>
+  <p class="roomnote" id="roomnote">الصالة ٤٥ م² · الوحدة زي الاستلام — صور ٣٦٠° حقيقية</p>
 
   <div class="stats">
     <div><b>١٤٠ م²</b><small>مساحة الوحدة</small></div>
@@ -145,7 +167,7 @@ footer a{color:var(--gold-l);text-decoration:none}
 <section id="tour">
   <div class="wrap">
     <h2>اللي بتشوفه في الجولة</h2>
-    <p class="sub">نفس المساحة اللي في العقد، بالفرش المقترح. كل حاجة في المشهد اتبنت بمقاسات الوحدة الفعلية، مش صورة مركبة.</p>
+    <p class="sub">الجولة صور ٣٦٠ درجة حقيقية لشقة بنفس التقسيم: الصالة زي ما بتستلمها، والغرف بالفرش المقترح. اسحب في أي اتجاه ولف ٣٦٠ درجة، ودوس على أي نقطة في المشهد تعرفك المكان.</p>
     <div class="grid2">
       <div class="card"><h3>صالة ٤٥ متر</h3><p>فتحة ٤ متر على البلكونة، شباك ألوميتال دبل، وتكييف سبليت متوصّل.</p></div>
       <div class="card"><h3>مطبخ أمريكي ١٤ متر</h3><p>جرانيت، خزائن فوق وتحت، ومكان غسالة أطباق. مفتوح على السفرة.</p></div>
@@ -216,19 +238,20 @@ footer a{color:var(--gold-l);text-decoration:none}
 <section id="ask">
   <div class="wrap faq">
     <h2>أسئلة بتتكرر</h2>
-    <details><summary>الجولة دي هي الوحدة نفسها؟</summary><p>الجولة مبنية بمقاسات الوحدة الفعلية من الكروكي، والفرش مقترح للتوضيح. الفرق بين الوحدات في الفيو والدور بس.</p></details>
+    <details><summary>الجولة دي هي الوحدة نفسها؟</summary><p>الجولة صور ٣٦٠ درجة حقيقية لشقة نموذج بنفس التقسيم والمقاسات. الفرق بين الوحدات في الفيو والدور والتشطيب، والمعاينة في المشروع هي اللي بتحدد.</p></details>
     <details><summary>القسط ثابت ولا بيتغير؟</summary><p>القسط ثابت على ٦٠ شهر بدون فوائد، وبيبدأ بعد ٣ شهور من التعاقد.</p></details>
     <details><summary>فيه جراج ومصعد؟</summary><p>أيوة، جراج تحت الأرض بمكان مخصص لكل وحدة، ومصعدين لكل عمارة.</p></details>
     <details><summary>أقدر أغير التشطيب؟</summary><p>الوحدات بتتسلم سوبر لوكس جاهزة للسكن. تغيير التشطيب متاح في وحدات المرحلة التانية بس.</p></details>
   </div>
 </section>
+
 </main>
 
 <footer>
   <div class="wrap">
     <p><b>دار المعمار</b> — كمبوند الياسمين، التجمع الخامس. مكتب البيع: ١٠ ص لـ٦ م ماعدا الجمعة.</p>
     <p style="margin-top:.4rem">واتساب وتليفون: <a href="tel:+201200581162">0120 058 1162</a></p>
-    <p style="margin-top:.8rem;font-size:.8rem;color:#8fa19b">نموذج عرض من بولا مرقوس — المشروع والأسعار والأرقام توضيحية، والجولة 3D اتبنت بـThree.js.</p>
+    <p style="margin-top:.8rem;font-size:.8rem;color:#8fa19b">نموذج عرض من بولا مرقوس — المشروع والأسعار والأرقام توضيحية. صور الجولة ٣٦٠° من Poly Haven برخصة CC0 (مسموح استخدامها تجاريًا)، والعارض مبني بـThree.js.</p>
   </div>
 </footer>
 
@@ -242,340 +265,295 @@ import * as THREE from './three.module.min.js';
 const stage = document.getElementById('stage');
 const hint = document.getElementById('hint');
 const poster = stage.querySelector('img.poster');
+const spotsEl = document.getElementById('spots');
+const loaderEl = document.getElementById('loader');
+const roomsEl = document.getElementById('views');
+const noteEl = document.getElementById('roomnote');
 
-function noWebGL(){
+const SCENES = [
+  {id:'living', file:'living.jpg', note:'الصالة ٤٥ م² · الوحدة زي الاستلام — صور ٣٦٠° حقيقية',
+   start:{u:0.62, v:0.50},
+   spots:[{u:0.615,v:0.44,t:'الشباك والفيو'},{u:0.80,v:0.55,t:'أرضية باركيه'},{u:0.353,v:0.47,t:'المدخل'},{u:0.08,v:0.50,t:'الممر'}]},
+  {id:'master', file:'master.jpg', note:'الماستر ٢٢ م² · بحمام خاص ودولاب ٣ متر',
+   start:{u:0.75, v:0.50},
+   spots:[{u:0.85,v:0.52,t:'السرير'},{u:0.63,v:0.45,t:'بلكونة'},{u:0.46,v:0.52,t:'المكتب'},{u:0.15,v:0.48,t:'الدولاب'}]},
+  {id:'room2', file:'room2.jpg', note:'غرفة ٢ · ١٦ م² · بالفرش المقترح',
+   start:{u:0.85, v:0.52},
+   spots:[{u:0.82,v:0.52,t:'السرير'},{u:0.58,v:0.42,t:'الشباك'},{u:0.35,v:0.47,t:'المكتب والتلفزيون'}]},
+  {id:'bath', file:'bath.jpg', note:'حمام ٢ · ٧ م² · سيراميك كامل',
+   start:{u:0.50, v:0.52},
+   spots:[{u:0.46,v:0.58,t:'البانيو'},{u:0.15,v:0.50,t:'الدش'},{u:0.57,v:0.35,t:'الشباك'}]}
+];
+
+const dirOf = (u, v) => {
+  const th = Math.PI * v, s = Math.sin(th);
+  return new THREE.Vector3(Math.cos(2*Math.PI*u)*s, Math.cos(th), Math.sin(2*Math.PI*u)*s).normalize();
+};
+const ypOf = (u, v) => {
+  const d = dirOf(u, v);
+  return {yaw: Math.atan2(-d.x, -d.z), pitch: Math.asin(Math.max(-1, Math.min(1, d.y)))};
+};
+const clamp = (x, a, b) => x < a ? a : (x > b ? b : x);
+const nearAngle = (from, to) => {
+  let d = (to - from) % (2*Math.PI);
+  if (d > Math.PI) d -= 2*Math.PI;
+  if (d < -Math.PI) d += 2*Math.PI;
+  return from + d;
+};
+
+function noWebGL(msg){
   if (poster) poster.hidden = false;
   if (hint) hint.style.display = 'none';
+  if (spotsEl) spotsEl.style.display = 'none';
+  const zb = stage.querySelector('.zoombar'); if (zb) zb.style.display = 'none';
+  if (roomsEl) roomsEl.style.display = 'none';
   const b = stage.querySelector('.badge3d'); if (b) b.textContent = 'صورة من الوحدة';
+  if (msg && noteEl) noteEl.textContent = msg;
 }
-let gl = null;
-try { const c = document.createElement('canvas'); gl = c.getContext('webgl2') || c.getContext('webgl'); } catch(e){ gl = null; }
-if (!gl) { noWebGL(); } else { boot(); }
 
-function tex(kind){
-  const s = 128, cv = document.createElement('canvas'); cv.width = cv.height = s;
-  const x = cv.getContext('2d');
-  if (kind === 'wood'){
-    x.fillStyle = '#9a6b40'; x.fillRect(0,0,s,s);
-    for (let i=0;i<8;i++){
-      x.fillStyle = i%2 ? '#8d5f37' : '#a4744a';
-      x.fillRect(0, i*16, s, 15);
-      x.strokeStyle = 'rgba(60,35,15,.35)'; x.lineWidth = 1;
-      x.beginPath(); x.moveTo(0, i*16+.5); x.lineTo(s, i*16+.5); x.stroke();
-    }
-    for (let i=0;i<160;i++){
-      x.fillStyle = 'rgba(70,45,25,'+(Math.random()*.12)+')';
-      x.fillRect(Math.random()*s, Math.random()*s, 1+Math.random()*10, 1);
-    }
-  } else if (kind === 'rug'){
-    x.fillStyle = '#c9b79a'; x.fillRect(0,0,s,s);
-    x.strokeStyle = '#a3906f'; x.lineWidth = 3;
-    for (let i=0;i<s;i+=16){ x.beginPath(); x.moveTo(i,0); x.lineTo(i+16,s); x.stroke(); }
-    x.strokeStyle = '#8a7857'; x.lineWidth = 6; x.strokeRect(3,3,s-6,s-6);
-  } else if (kind === 'wall'){
-    x.fillStyle = '#efe9dd'; x.fillRect(0,0,s,s);
-    for (let i=0;i<600;i++){ x.fillStyle = 'rgba(190,180,165,'+(Math.random()*.10)+')'; x.fillRect(Math.random()*s, Math.random()*s, 2, 2); }
-  } else {
-    x.fillStyle = '#dcd3c2'; x.fillRect(0,0,s,s);
-    for (let i=0;i<200;i++){ x.fillStyle='rgba(180,170,155,'+(Math.random()*.2)+')'; x.fillRect(Math.random()*s,Math.random()*s,3,1); }
-  }
-  const t = new THREE.CanvasTexture(cv);
-  t.wrapS = t.wrapT = THREE.RepeatWrapping;
-  t.colorSpace = THREE.SRGBColorSpace;
-  t.anisotropy = 2;
-  return t;
-}
+let gl = null;
+try { const c = document.createElement('canvas'); gl = c.getContext('webgl2') || c.getContext('webgl'); } catch (e) { gl = null; }
+if (!gl) { noWebGL('المتصفح ده مش بيدعم WebGL — دي صورة من الوحدة.'); } else { boot(); }
 
 function boot(){
-const mobile = matchMedia('(max-width: 820px)').matches || (navigator.hardwareConcurrency||4) <= 4;
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const mobile = matchMedia('(max-width: 820px)').matches;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-const renderer = new THREE.WebGLRenderer({ antialias: !mobile, powerPreference: 'high-performance' });
-renderer.setPixelRatio(Math.min(devicePixelRatio || 1, mobile ? 1.5 : 2));
-renderer.outputColorSpace = THREE.SRGBColorSpace;
-renderer.toneMapping = THREE.ACESFilmicToneMapping;
-renderer.toneMappingExposure = 1.12;
-renderer.shadowMap.enabled = !mobile;
-renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-renderer.domElement.setAttribute('aria-hidden','true');
-stage.appendChild(renderer.domElement);
+  const renderer = new THREE.WebGLRenderer({ antialias: !mobile, powerPreference: 'high-performance' });
+  renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.domElement.setAttribute('aria-hidden', 'true');
+  stage.appendChild(renderer.domElement);
+  const cv = renderer.domElement;
 
-const scene = new THREE.Scene();
-scene.background = new THREE.Color(0x0b1512);
-const camera = new THREE.PerspectiveCamera(mobile ? 66 : 58, 1, 0.1, 80);
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(70, 1, 0.1, 120);
+  camera.rotation.order = 'YXZ';
 
-const mat = (c, r=0.85, m=0) => new THREE.MeshStandardMaterial({ color: c, roughness: r, metalness: m });
-const M = {
-  wall: new THREE.MeshStandardMaterial({ map: tex('wall'), color: 0xffffff, roughness: 0.95 }),
-  floor: new THREE.MeshStandardMaterial({ map: tex('wood'), color: 0xffffff, roughness: 0.6 }),
-  rug: new THREE.MeshStandardMaterial({ map: tex('rug'), roughness: 0.95 }),
-  sofa: mat(0x3f5f52, 0.92),
-  sofa2: mat(0x2f4a40, 0.92),
-  wood: mat(0x7a5334, 0.7),
-  dark: mat(0x21282a, 0.55),
-  metal: mat(0x8f979a, 0.35, 0.75),
-  white: mat(0xf3f1ec, 0.75),
-  stone: mat(0xd9d3c6, 0.6),
-  green: mat(0x2f6b46, 0.9),
-  green2: mat(0x3f8a55, 0.9),
-  glass: new THREE.MeshStandardMaterial({ color: 0xbfe3ea, roughness: 0.08, metalness: 0, transparent: true, opacity: 0.22 }),
-  emit: new THREE.MeshStandardMaterial({ color: 0xfff3d6, emissive: 0xffe6b0, emissiveIntensity: 1.6, roughness: 1 }),
-  sky: mat(0x0b1512, 1)
-};
-const box = (w,h,d, material, x,y,z, parent=scene) => {
-  const m = new THREE.Mesh(new THREE.BoxGeometry(w,h,d), material);
-  m.position.set(x,y,z); m.castShadow = !mobile; m.receiveShadow = true; parent.add(m); return m;
-};
+  const geo = new THREE.SphereGeometry(50, 72, 48);
+  geo.scale(-1, 1, 1);
+  const mat = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0 });
+  const mesh = new THREE.Mesh(geo, mat);
+  scene.add(mesh);
 
-/* ---------- الغرفة ---------- */
-const RX = 3.6, RZ = 3.2, H = 2.85;   // نصف العرض، نصف العمق، الارتفاع
-const floor = new THREE.Mesh(new THREE.PlaneGeometry(RX*2, RZ*2), M.floor);
-floor.rotation.x = -Math.PI/2; floor.receiveShadow = true; scene.add(floor);
-M.floor.map.repeat.set(3, 3);
+  const maxAniso = renderer.capabilities.getMaxAnisotropy();
+  const texLoader = new THREE.TextureLoader();
+  const cache = {};
 
-const ceil = new THREE.Mesh(new THREE.PlaneGeometry(RX*2, RZ*2), mat(0xf7f4ee, 1));
-ceil.rotation.x = Math.PI/2; ceil.position.y = H; scene.add(ceil);
-
-// الحوائط: خلفية فيها شباك، يمين، شمال فيها باب، قدام فيها فتحة المدخل
-const WT = 0.16;
-// خلفي بفتحة شباك 4.6×1.95
-box(1.3, H, WT, M.wall, -2.95, H/2, -RZ);
-box(1.3, H, WT, M.wall, 2.95, H/2, -RZ);
-box(4.6, 0.55, WT, M.wall, 0, 0.275, -RZ);
-box(4.6, 0.35, WT, M.wall, 0, H - 0.175, -RZ);
-box(WT, H, RZ*2, M.wall, RX, H/2, 0);                  // يمين
-box(WT, H, 2.0, M.wall, -RX, H/2, -RZ + 1.0);          // شمال (جزء)
-box(WT, H, 2.0, M.wall, -RX, H/2, RZ - 1.0);           // شمال (جزء)
-box(WT, 0.75, 1.4, M.wall, -RX, 2.47, 0);              // شمال فوق الباب
-box(RX*2, H, WT, M.wall, 0, H/2, RZ);                  // قدام
-// فتحة المدخل في الحائط القدامي
-box(1.6, 2.15, 0.02, mat(0x2a3b35, 1), 0, 1.08, RZ - 0.05);
-box(0.06, 2.2, 0.1, mat(0x3b4a44, .8), -0.83, 1.1, RZ - 0.06);
-box(0.06, 2.2, 0.1, mat(0x3b4a44, .8), 0.83, 1.1, RZ - 0.06);
-box(1.72, 0.06, 0.1, mat(0x3b4a44, .8), 0, 2.18, RZ - 0.06);
-
-/* الشباك الكبير */
-const win = new THREE.Group(); win.position.set(0, 0, -RZ + 0.06); scene.add(win);
-box(0.1, 1.95, 0.12, M.dark, -2.3, 1.52, 0, win);
-box(0.1, 1.95, 0.12, M.dark, 2.3, 1.52, 0, win);
-box(4.7, 0.1, 0.12, M.dark, 0, 2.5, 0, win);
-box(4.7, 0.1, 0.12, M.dark, 0, 0.55, 0, win);
-const glassPane = new THREE.Mesh(new THREE.PlaneGeometry(4.4, 1.75), M.glass);
-glassPane.position.set(0, 1.62, 0.02); win.add(glassPane);
-box(0.07, 1.75, 0.07, M.dark, 0, 1.62, 0.03, win);
-box(4.4, 0.06, 0.07, M.dark, 0, 1.62, 0.03, win);
-box(4.9, 0.09, 0.3, M.stone, 0, 0.5, 0.1, win);   // حرف الشباك
-const curt = mat(0xd7c9ae, 1);
-box(0.42, 2.1, 0.1, curt, -2.42, 1.5, 0.12, win);
-box(0.42, 2.1, 0.1, curt, 2.42, 1.5, 0.12, win);
-box(5.2, 0.06, 0.12, M.dark, 0, 2.56, 0.12, win);
-
-/* برّه: سما وبلكونة وعمارات بعيدة */
-const skyCv = document.createElement('canvas'); skyCv.width = 8; skyCv.height = 64;
-const sg = skyCv.getContext('2d').createLinearGradient(0,0,0,64);
-sg.addColorStop(0,'#7fb6d8'); sg.addColorStop(0.55,'#cfe4ee'); sg.addColorStop(1,'#eef3ea');
-const sx2 = skyCv.getContext('2d'); sx2.fillStyle = sg; sx2.fillRect(0,0,8,64);
-const skyTex = new THREE.CanvasTexture(skyCv); skyTex.colorSpace = THREE.SRGBColorSpace;
-const skyGeo = new THREE.PlaneGeometry(46, 22);
-const skyMat = new THREE.MeshBasicMaterial({ map: skyTex });
-const skyPlane = new THREE.Mesh(skyGeo, skyMat); skyPlane.position.set(0, 8, -20); scene.add(skyPlane);
-box(16, 0.1, 4.0, M.stone, 0, 0.05, -RZ - 2.0);           // أرضية البلكونة
-box(16, 0.06, 0.14, mat(0xf2eee4, .9), 0, 1.05, -RZ - 3.95);
-box(16, 0.05, 0.1, mat(0xf2eee4, .9), 0, 0.55, -RZ - 3.95);
-for (let i=-7;i<=7;i+=1) box(0.04, 0.55, 0.04, mat(0xdfe4e0, .5, .4), i, 0.78, -RZ - 3.9);
-for (let i=0;i<5;i++){                                      // عمارات بعيدة
-  const h = 5 + Math.random()*7, w = 2 + Math.random()*3;
-  box(w, h, 2, mat(0xa9bcc4, 1), -12 + i*6, h/2 - 1, -26 - Math.random()*8);
-}
-const lawn = new THREE.Mesh(new THREE.PlaneGeometry(44, 14), mat(0x5d7f4e, 1));
-lawn.rotation.x = -Math.PI/2; lawn.position.set(0, -0.35, -RZ - 9); scene.add(lawn);
-for (let i=0;i<7;i++){
-  const tx = -16 + i*5.2, tz = -RZ - 13 - (i%2)*4;
-  box(0.2, 2.0, 0.2, mat(0x6b5540, .9), tx, 0.6, tz);
-  const cn = new THREE.Mesh(new THREE.SphereGeometry(1.25 + (i%3)*0.2, 10, 8), i%2 ? mat(0x4a7a58,1) : mat(0x54885f,1));
-  cn.position.set(tx, 2.1, tz); cn.scale.y = 0.85; scene.add(cn);
-}
-
-/* ---------- الفرش ---------- */
-const sofa = new THREE.Group(); sofa.position.set(2.35, 0, -0.5); scene.add(sofa);
-box(0.95, 0.2, 2.6, M.sofa, 0, 0.42, 0, sofa);
-box(0.22, 0.72, 2.6, M.sofa2, 0.36, 0.66, 0, sofa);
-box(0.9, 0.42, 0.18, M.sofa2, 0, 0.5, 1.28, sofa);
-box(0.9, 0.42, 0.18, M.sofa2, 0, 0.5, -1.28, sofa);
-for (let i=-1;i<=1;i++) box(0.8, 0.16, 0.78, M.sofa, -0.02, 0.58, i*0.82, sofa);
-for (let i=0;i<4;i++){ const l = box(0.08,0.32,0.08, M.wood, 0.3, 0.16, -1.2 + i*0.8, sofa); l.castShadow=false; }
-const cush = box(0.26, 0.3, 0.3, mat(0xc8a24a, .95), 0.12, 0.72, 0.6, sofa); cush.rotation.z = 0.16;
-
-/* الترابيزة والفرشة */
-const rug = new THREE.Mesh(new THREE.PlaneGeometry(3.4, 2.4), M.rug);
-rug.rotation.x = -Math.PI/2; rug.position.set(0.6, 0.012, -0.5); rug.receiveShadow = true; scene.add(rug);
-const tbl = new THREE.Group(); tbl.position.set(0.9, 0, -0.5); scene.add(tbl);
-box(1.15, 0.09, 0.62, M.wood, 0, 0.4, 0, tbl);
-for (const [dx,dz] of [[-.48,-.24],[.48,-.24],[-.48,.24],[.48,.24]]) box(0.06, 0.4, 0.06, M.dark, dx, 0.2, dz, tbl);
-box(0.3, 0.04, 0.22, mat(0x9c3d3d, .9), -0.1, 0.46, 0.02, tbl);
-
-/* حيطة التلفزيون */
-box(0.42, 0.45, 2.2, M.wood, -RX + 0.25, 0.22, -1.3);
-box(0.06, 0.9, 1.62, M.dark, -RX + 0.06, 1.55, -1.3);
-box(0.04, 0.62, 1.1, mat(0x8a6f52, .95), RX - 0.1, 1.95, -0.5);   // لوحة فوق الكنبة
-box(0.06, 0.68, 1.16, M.dark, RX - 0.12, 1.95, -0.5);
-const screen = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 0.8), new THREE.MeshBasicMaterial({ color: 0x14201f }));
-screen.rotation.y = Math.PI/2; screen.position.set(-RX + 0.1, 1.55, -1.3); scene.add(screen);
-
-/* نبات واباجورة */
-const plant = new THREE.Group(); plant.position.set(-2.85, 0, -2.5); scene.add(plant);
-const pot = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.18, 0.42, 14), M.stone);
-pot.position.y = 0.21; plant.add(pot);
-for (let i=0;i<4;i++){
-  const s = new THREE.Mesh(new THREE.SphereGeometry(0.3 + i*0.03, 10, 8), i%2 ? M.green : M.green2);
-  s.position.set(Math.sin(i*1.7)*0.16, 0.62 + i*0.24, Math.cos(i*1.7)*0.16); s.scale.y = 0.8; plant.add(s);
-}
-box(0.05, 0.9, 0.05, M.dark, 0.3, 0.45, 0, plant);
-const lamp = new THREE.Group(); lamp.position.set(3.05, 0, -2.5); scene.add(lamp);
-const lb = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.16, 0.05, 12), M.dark); lb.position.y = 0.03; lamp.add(lb);
-const ls = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 1.45, 8), M.metal); ls.position.y = 0.75; lamp.add(ls);
-const shade = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.26, 0.28, 14, 1, true), M.emit); shade.position.y = 1.5; lamp.add(shade);
-
-/* المطبخ على الحيطة القدامية */
-box(2.1, 0.9, 0.62, M.white, -2.45, 0.45, RZ - 0.36);
-box(2.15, 0.06, 0.66, M.stone, -2.45, 0.93, RZ - 0.36);
-box(2.1, 0.6, 0.34, mat(0xe7e2d7, .8), -2.45, 2.05, RZ - 0.2);
-box(0.5, 0.02, 0.4, M.metal, -2.1, 0.97, RZ - 0.36);       // حوض
-box(0.06, 0.28, 0.06, M.metal, -2.1, 1.12, RZ - 0.48);
-box(1.1, 0.55, 0.55, mat(0x2b3336, .6, .3), -3.0, 1.25, RZ - 0.36); // ثلاجة صغيرة
-box(2.2, 0.62, 0.03, mat(0xcfd8d3, .5), -2.45, 1.28, RZ - 0.66);    // سيراميك
-
-/* السفرة */
-const din = new THREE.Group(); din.position.set(0.95, 0, 1.95); scene.add(din);
-box(1.5, 0.07, 0.95, M.wood, 0, 0.73, 0, din);
-for (const [dx,dz] of [[-.62,-.36],[.62,-.36],[-.62,.36],[.62,.36]]) box(0.07, 0.73, 0.07, M.dark, dx, 0.36, dz, din);
-for (const [dx,dz] of [[-.5,.85],[.5,.85],[-.5,-.85],[.5,-.85]]){
-  box(0.44, 0.05, 0.44, M.wood, dx, 0.45, dz, din);
-  box(0.44, 0.5, 0.05, M.wood, dx, 0.7, dz + (dz>0?0.2:-0.2), din);
-  for (const [ax,az] of [[-.18,-.18],[.18,-.18],[-.18,.18],[.18,.18]]) box(0.04,0.45,0.04, M.dark, dx+ax, 0.22, dz+az, din);
-}
-
-/* نجفة فوق السفرة */
-const pend = new THREE.Group(); pend.position.set(0.95, 0, 1.95); scene.add(pend);
-const pWire = new THREE.Mesh(new THREE.CylinderGeometry(0.008,0.008,0.75,6), M.dark); pWire.position.y = H - 0.38; pend.add(pWire);
-const pShade = new THREE.Mesh(new THREE.ConeGeometry(0.19, 0.22, 16, 1, true), M.emit); pShade.position.y = H - 0.86; pend.add(pShade);
-const pBulb = new THREE.Mesh(new THREE.SphereGeometry(0.07, 10, 8), M.emit); pBulb.position.y = H - 0.95; pend.add(pBulb);
-const pendLight = new THREE.PointLight(0xffe0b0, 3.5, 5, 2); pendLight.position.set(0.95, H - 0.95, 1.95); scene.add(pendLight);
-
-/* تفاصيل صغيرة */
-box(0.9, 0.6, 0.04, mat(0x9aa7a0, .95), -1.6, 1.75, RZ - 0.11);
-box(1.0, 0.7, 0.05, M.dark, -1.6, 1.75, RZ - 0.09);
-const sideT = new THREE.Group(); sideT.position.set(3.15, 0, 1.4); scene.add(sideT);
-box(0.5, 0.05, 0.5, M.wood, 0, 0.52, 0, sideT);
-for (const [dx,dz] of [[-.2,-.2],[.2,-.2],[-.2,.2],[.2,.2]]) box(0.04, 0.52, 0.04, M.dark, dx, 0.26, dz, sideT);
-const vase = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.09, 0.24, 10), mat(0xb8b0a2, .8)); vase.position.set(0, 0.66, 0); sideT.add(vase);
-
-/* ضوء الدفاية في الممر */
-const hall = new THREE.Mesh(new THREE.PlaneGeometry(1.3, 2.0), new THREE.MeshBasicMaterial({ color: 0xffdc9e }));
-hall.rotation.y = Math.PI/2; hall.position.set(-RX + 0.12, 1.05, 0); scene.add(hall);
-
-/* ---------- الإضاءة ---------- */
-scene.add(new THREE.AmbientLight(0xffffff, 0.22));
-scene.add(new THREE.HemisphereLight(0xe4f2ff, 0xa8a296, 0.9));
-const sun = new THREE.DirectionalLight(0xfff1d8, 3.1);
-sun.position.set(4.5, 7.5, -9); sun.target.position.set(-0.5, 1, 0.5);
-if (!mobile){
-  sun.castShadow = true;
-  sun.shadow.mapSize.set(1024, 1024);
-  const c = sun.shadow.camera; c.left = -9; c.right = 9; c.top = 9; c.bottom = -9; c.near = 1; c.far = 32;
-  sun.shadow.bias = -0.0009;
-}
-scene.add(sun); scene.add(sun.target);
-const fill = new THREE.PointLight(0xfff0dc, 4, 12, 2); fill.position.set(0, 2.4, 0.4); scene.add(fill);
-const lampLight = new THREE.PointLight(0xffcf8a, 5, 6, 2); lampLight.position.set(3.05, 1.55, -2.5); scene.add(lampLight);
-const disc = new THREE.Mesh(new THREE.CircleGeometry(0.22, 16), M.emit);
-disc.rotation.x = Math.PI/2; disc.position.set(0, H - 0.02, 0.4); scene.add(disc);
-
-/* ---------- الكاميرا والتفاعل ---------- */
-const VIEWS = [
-  { p:[2.9, 1.55, 1.7],  t:[-0.8, 1.0, -1.5] },
-  { p:[2.2, 1.55, -0.6], t:[0.5, 1.0, 2.4] },
-  { p:[1.3, 1.5, 0.9],   t:[-3.4, 1.15, -1.2] },
-  { p:[0.0, 1.45, 0.4],  t:[0.0, 1.3, -3.2] },
-  { p:[0.0, 1.6, 2.7],   t:[0.0, 1.2, -1.2] }
-];
-const sph = v => {
-  const o = new THREE.Vector3(v.p[0]-v.t[0], v.p[1]-v.t[1], v.p[2]-v.t[2]);
-  const r = o.length();
-  return { th: Math.atan2(o.x, o.z), ph: Math.acos(o.y / r), r };
-};
-const S0 = sph(VIEWS[4]);
-const st = { th:S0.th, ph:S0.ph, r:S0.r, t:new THREE.Vector3(...VIEWS[4].t) };
-const want = { th:st.th, ph:st.ph, r:st.r, t:st.t.clone() };
-let touched = false, lastMove = 0;
-
-function setView(i){
-  const v = VIEWS[i]; if (!v) return;
-  const s = sph(v);
-  want.th = s.th; want.ph = s.ph; want.r = s.r; want.t.set(v.t[0], v.t[1], v.t[2]);
-  lastMove = performance.now();
-  document.querySelectorAll('#views button').forEach((b, k) => b.classList.toggle('on', k === i));
-}
-document.getElementById('views').addEventListener('click', e => {
-  const b = e.target.closest('button'); if (b) setView(+b.dataset.view);
-});
-
-const el = renderer.domElement;
-let dragging = false, px = 0, py = 0;
-el.addEventListener('pointerdown', e => {
-  dragging = true; px = e.clientX; py = e.clientY; lastMove = performance.now();
-  el.setPointerCapture(e.pointerId);
-  if (!touched){ touched = true; hint.style.opacity = '0'; setTimeout(()=>hint.remove(), 500); }
-});
-el.addEventListener('pointermove', e => {
-  if (!dragging) return;
-  const dx = e.clientX - px, dy = e.clientY - py;
-  px = e.clientX; py = e.clientY; lastMove = performance.now();
-  want.th -= dx * 0.0055;
-  want.th = Math.max(-3.0, Math.min(3.0, want.th));
-  if (e.pointerType === 'mouse'){
-    want.ph = Math.max(0.85, Math.min(1.55, want.ph - dy * 0.004));
+  function loadTex(s){
+    if (cache[s.id]) return Promise.resolve(cache[s.id]);
+    return new Promise((res, rej) => {
+      texLoader.load(s.file, t => {
+        t.colorSpace = THREE.SRGBColorSpace;
+        t.anisotropy = Math.min(8, maxAniso);
+        t.minFilter = THREE.LinearMipmapLinearFilter;
+        t.needsUpdate = true;
+        cache[s.id] = t; res(t);
+      }, undefined, rej);
+    });
   }
-});
-const stop = () => { dragging = false; };
-el.addEventListener('pointerup', stop); el.addEventListener('pointercancel', stop);
-el.addEventListener('pointerleave', stop);
 
-function resize(){
-  const w = stage.clientWidth, h = stage.clientHeight;
-  if (!w || !h) return;
-  renderer.setSize(w, h, false);
-  camera.aspect = w / h; camera.updateProjectionMatrix();
-}
-new ResizeObserver(resize).observe(stage);
-resize();
+  let cur = 0;
+  let yaw = 0, pitch = 0, tYaw = 0, tPitch = 0;
+  let fov = mobile ? 76 : 70, tFov = fov;
+  let vYaw = 0, vPitch = 0;
+  let dragging = false, lastX = 0, lastY = 0, moved = 0;
+  let lastInteract = performance.now();
+  let firstReady = false;
 
-let visible = true;
-new IntersectionObserver(en => { visible = en[0].isIntersecting; }, { threshold: 0.05 }).observe(stage);
+  function showLoader(on){ loaderEl.classList.toggle('on', !!on); }
 
-const clock = new THREE.Clock();
-function frame(){
-  requestAnimationFrame(frame);
-  if (!visible || document.hidden) return;
-  const dt = Math.min(clock.getDelta(), 0.05);
-  const idle = performance.now() - lastMove > 3500;
-  if (idle && !reduce && !dragging){ want.th += dt * 0.05; if (Math.abs(want.th - st.th) > 0.5) want.th = st.th; }
-  st.th += (want.th - st.th) * Math.min(1, dt * 6);
-  st.ph += (want.ph - st.ph) * Math.min(1, dt * 6);
-  st.r += (want.r - st.r) * Math.min(1, dt * 6);
-  st.t.lerp(want.t, Math.min(1, dt * 6));
-  const sp = Math.sin(st.ph);
-  camera.position.set(
-    st.t.x + st.r * sp * Math.sin(st.th),
-    st.t.y + st.r * Math.cos(st.ph),
-    st.t.z + st.r * sp * Math.cos(st.th)
-  );
-  camera.lookAt(st.t);
-  renderer.render(scene, camera);
-}
-frame();
-window.__tour3d = { setView, ready:true, dbg:()=>[camera.position.toArray().map(v=>+v.toFixed(2)), +st.th.toFixed(2), +want.th.toFixed(2)] };
+  function buildSpots(s){
+    spotsEl.innerHTML = '';
+    s.spots.forEach(sp => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'spot';
+      b.innerHTML = '<i></i><span></span>';
+      b.querySelector('span').textContent = sp.t;
+      b._v = dirOf(sp.u, sp.v);
+      b.addEventListener('click', ev => {
+        ev.stopPropagation();
+        const yp = ypOf(sp.u, sp.v);
+        tYaw = nearAngle(tYaw, yp.yaw);
+        tPitch = clamp(yp.pitch, -1.2, 1.2);
+        vYaw = vPitch = 0;
+        lastInteract = performance.now();
+        hideHint();
+      });
+      spotsEl.appendChild(b);
+    });
+  }
+
+  function setScene(i){
+    cur = i;
+    const s = SCENES[i];
+    const yp = ypOf(s.start.u, s.start.v);
+    tYaw = nearAngle(tYaw, yp.yaw);
+    tPitch = yp.pitch;
+    vYaw = vPitch = 0;
+    [...roomsEl.children].forEach((b, k) => b.classList.toggle('on', k === i));
+    noteEl.textContent = s.note;
+    showLoader(true);
+    loadTex(s).then(t => {
+      mat.map = t;
+      mat.needsUpdate = true;
+      mat.opacity = 1;
+      buildSpots(s);
+      showLoader(false);
+      if (!firstReady){ firstReady = true; poster.hidden = true; }
+    }).catch(() => {
+      showLoader(false);
+      noWebGL('المشهد مش راضي يتحمل — دي صورة من الوحدة.');
+    });
+  }
+
+  function hideHint(){ if (hint) hint.style.opacity = 0; }
+
+  // interaction
+  cv.addEventListener('pointerdown', e => {
+    dragging = true; moved = 0; vYaw = vPitch = 0;
+    lastX = e.clientX; lastY = e.clientY;
+    try { cv.setPointerCapture(e.pointerId); } catch (err) {}
+    stage.classList.add('dragging');
+    lastInteract = performance.now();
+  });
+  cv.addEventListener('pointermove', e => {
+    if (!dragging) return;
+    const dx = e.clientX - lastX, dy = e.clientY - lastY;
+    lastX = e.clientX; lastY = e.clientY;
+    moved += Math.abs(dx) + Math.abs(dy);
+    const k = 0.0026 * (fov / 70);
+    tYaw += dx * k;
+    tPitch = clamp(tPitch + dy * k, -1.2, 1.2);
+    vYaw = dx * k * 0.5;
+    vPitch = dy * k * 0.35;
+    lastInteract = performance.now();
+    if (moved > 12) hideHint();
+  });
+  const endDrag = () => {
+    if (!dragging) return;
+    dragging = false;
+    stage.classList.remove('dragging');
+    lastInteract = performance.now();
+  };
+  cv.addEventListener('pointerup', endDrag);
+  cv.addEventListener('pointercancel', endDrag);
+  cv.addEventListener('pointerleave', endDrag);
+
+  cv.addEventListener('wheel', e => {
+    e.preventDefault();
+    tFov = clamp(tFov + e.deltaY * 0.05, 45, 95);
+    lastInteract = performance.now();
+  }, { passive: false });
+
+  stage.querySelectorAll('.zoombar button').forEach(b => {
+    b.addEventListener('click', () => {
+      tFov = clamp(tFov + (b.dataset.z === 'in' ? -9 : 9), 45, 95);
+      lastInteract = performance.now();
+    });
+  });
+
+  roomsEl.addEventListener('click', e => {
+    const b = e.target.closest('button[data-room]');
+    if (!b) return;
+    const i = parseInt(b.dataset.room, 10);
+    if (i !== cur) { setScene(i); lastInteract = performance.now(); }
+  });
+
+  window.addEventListener('keydown', e => {
+    if (!stage.contains(document.activeElement) && document.activeElement !== document.body) return;
+    const step = 0.09;
+    if (e.key === 'ArrowLeft')  { tYaw -= step; lastInteract = performance.now(); }
+    if (e.key === 'ArrowRight') { tYaw += step; lastInteract = performance.now(); }
+    if (e.key === 'ArrowUp')    { tPitch = clamp(tPitch + step, -1.2, 1.2); }
+    if (e.key === 'ArrowDown')  { tPitch = clamp(tPitch - step, -1.2, 1.2); }
+  });
+
+  // resize
+  function resize(){
+    const r = stage.getBoundingClientRect();
+    const w = Math.max(1, Math.round(r.width)), h = Math.max(1, Math.round(r.height));
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+  }
+  if (window.ResizeObserver) new ResizeObserver(resize).observe(stage); else window.addEventListener('resize', resize);
+  resize();
+
+  // spots projection
+  const tmp = new THREE.Vector3(), cd = new THREE.Vector3();
+  function updateSpots(){
+    if (!spotsEl.children.length) return;
+    const w = stage.clientWidth, h = stage.clientHeight;
+    cd.set(0, 0, -1).applyQuaternion(camera.quaternion);
+    for (const el of spotsEl.children){
+      const v = el._v;
+      if (v.dot(cd) <= 0.12){ el.style.opacity = 0; el.style.pointerEvents = 'none'; continue; }
+      tmp.copy(v).multiplyScalar(20).project(camera);
+      const x = (tmp.x * 0.5 + 0.5) * w;
+      const y = (-tmp.y * 0.5 + 0.5) * h;
+      if (x < -60 || x > w + 60 || y < -40 || y > h + 40){ el.style.opacity = 0; el.style.pointerEvents = 'none'; continue; }
+      const half = (el.offsetWidth || 120) / 2 + 6;
+      el.style.opacity = 1;
+      el.style.pointerEvents = 'auto';
+      el.style.left = clamp(x, half, Math.max(half, w - half)).toFixed(1) + 'px';
+      el.style.top = clamp(y, 22, h - 22).toFixed(1) + 'px';
+    }
+  }
+
+  // loop
+  let raf = null, prevT = performance.now(), visible = true;
+  function frame(t){
+    raf = requestAnimationFrame(frame);
+    const dt = Math.min(64, t - prevT); prevT = t;
+    if (!dragging){
+      tYaw += vYaw; tPitch = clamp(tPitch + vPitch, -1.2, 1.2);
+      vYaw *= 0.93; vPitch *= 0.93;
+      if (Math.abs(vYaw) < 1e-5) vYaw = 0;
+      if (Math.abs(vPitch) < 1e-5) vPitch = 0;
+      if (!reduce && t - lastInteract > 9000) tYaw += 0.00007 * dt;
+    }
+    yaw += (tYaw - yaw) * 0.14;
+    pitch += (tPitch - pitch) * 0.14;
+    fov += (tFov - fov) * 0.16;
+    camera.rotation.y = yaw;
+    camera.rotation.x = pitch;
+    if (Math.abs(camera.fov - fov) > 0.01){ camera.fov = fov; camera.updateProjectionMatrix(); }
+    mat.opacity += (1 - mat.opacity) * 0.12;
+    renderer.render(scene, camera);
+    updateSpots();
+  }
+  function start(){ if (!raf) { prevT = performance.now(); raf = requestAnimationFrame(frame); } }
+  function stop(){ if (raf) { cancelAnimationFrame(raf); raf = null; } }
+
+  if (window.IntersectionObserver){
+    new IntersectionObserver(en => {
+      visible = en[0].isIntersecting;
+      if (visible) start(); else stop();
+    }, { threshold: 0.02 }).observe(stage);
+  } else { start(); }
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) stop(); else if (visible) start();
+  });
+
+  let startIdx = 0;
+  const qRoom = new URLSearchParams(location.search).get('room');
+  const hRoom = location.hash.replace('#', '');
+  if (qRoom !== null && /^[0-3]$/.test(qRoom)) startIdx = parseInt(qRoom, 10);
+  else if (hRoom) { const k = SCENES.findIndex(s => s.id === hRoom); if (k >= 0) startIdx = k; }
+
+  setScene(startIdx);
+  start();
+
+  // gentle preload of the next room after the page settles
+  const conn = navigator.connection || {};
+  if (!conn.saveData && !/2g/.test(conn.effectiveType || '')){
+    setTimeout(() => { if (firstReady) loadTex(SCENES[1]).catch(() => {}); }, 6000);
+  }
 }
 </script>
+
 </body>
 </html>
